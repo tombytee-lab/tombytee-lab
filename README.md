@@ -1,16 +1,47 @@
-## Hi there 👋
 
-<!--
-**tombytee-lab/tombytee-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 🧪 TOMBYTEE LAB
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### `Experimenting • Building • Breaking • Learning`
+
+A personal playground for ideas, experiments and things I'm building.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Experimental%20Workspace-181717?style=for-the-badge&logo=github)](https://github.com/)
+
+</div>
+
+---
+
+## 🚀 About This Lab
+
+Welcome to **Tombytee Lab** — my personal space for experimenting with technology, exploring new ideas and building projects.
+
+This account is dedicated to development, testing and experimentation, separate from my main GitHub profile.
+
+## 🛠️ What I'm Working On
+
+| Area | Projects |
+|:---|:---|
+| 🖥️ Desktop | Windows apps, EXE tools & utilities |
+| 📱 Android | Applications, APKs & experiments |
+| 🤖 AI | AI-powered apps & automation |
+| ⚙️ Experiments | Prototypes, test builds & random ideas |
+
+## 🧪 Repository Status
+
+Most repositories here are experimental.
+
+- Projects may be unfinished or frequently updated.
+- Some builds are only for testing purposes.
+- Things might break. That's part of experimenting.
+
+---
+
+<div align="center">
+
+### BUILD. TEST. LEARN. REPEAT.
+
+**Made with curiosity by Tombytee 🇮🇳**
+
+</div>
